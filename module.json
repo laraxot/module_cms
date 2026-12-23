@@ -1,8 +1,17 @@
 {
     "name": "Cms",
     "alias": "cms",
-    "description": "",
-    "keywords": [],
+    "description": "Modulo Cms Laraxot legacy: pagine, blocchi, menu e contenuti per Laravel. Successore: module_cms_fila5.",
+    "keywords": [
+        "cms",
+        "content-management",
+        "pages",
+        "laravel",
+        "laravel-module",
+        "laraxot",
+        "php",
+        "legacy"
+    ],
     "priority": 3,
     "active": 1,
     "order": 3,
