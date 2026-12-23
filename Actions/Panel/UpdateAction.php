@@ -31,7 +31,6 @@ class UpdateAction
                 $foreign_key_name = $rows->getForeignKeyName();
                 $parent_key = $rows->getParentKey();
                 $data[$foreign_key_name] = $parent_key;
-            } else {
             }
         }
 
